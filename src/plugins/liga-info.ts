@@ -74,7 +74,7 @@ export default function ({ ligaWarriorRole }: { ligaWarriorRole: string }): Plug
                     title: 'Lichess Discord Bundesliga Team',
                     color: 0x8ab7ff,
                     description: `
-On Thursdays and Sundays members of the server play together in the Lichess Bundesliga. You can join the team on [lichess.org](https://lichess.org/team/${TEAM_ID}).
+Members of the server play together in the Lichess Bundesliga in Rapid on Mondays, Bullet on Wednesdays, and Blitz on Thursdays and Sundays. You can join the team on [lichess.org](https://lichess.org/team/${TEAM_ID}).
 If you want to be notified on Discord before tournaments, use !joinliga.
 `,
                     fields: [
