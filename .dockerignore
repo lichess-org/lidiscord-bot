@@ -1,6 +1,8 @@
-.github
-
-.env
-db
-dist
-node_modules
+*
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!tsconfig.json
+!LICENSE
+!src
+!migrations

@@ -1,6 +1,6 @@
 services:
   bot:
-    image: ghcr.io/fitztrev/lidiscord-bot:docker
+    image: ghcr.io/lichess-org/lidiscord-bot:docker
     restart: unless-stopped
     volumes:
       - /data/enbotsant/.env:/app/.env
